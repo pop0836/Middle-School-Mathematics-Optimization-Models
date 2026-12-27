@@ -84,6 +84,12 @@ body.zoom{--nav:0px}body.zoom aside{display:none}body.zoom .wrap{max-width:unset
 @media(min-width:761px){#measures{row-gap:10px;margin:16px 0}#chart{height:123px}#chartbox{margin-top:auto}}
 @media(min-width:761px) and (max-width:1210px){#measures div{font-size:12px;gap:4px}#measures b{font-size:13px}#measures{column-gap:10px}}
 @media(max-width:760px){.choices button{font-size:11px;padding:5px 7px}}
+
+body::after,dialog::after{content:"";position:fixed;inset:0;z-index:100;pointer-events:none;user-select:none;background:url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMzAiIGhlaWdodD0iMTg4Ij48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxNjUgOTQpIHJvdGF0ZSgtMjIpIiBmaWxsPSIjMjQ1MzZhIiBmb250LWZhbWlseT0iQXJpYWwsIHNhbnMtc2VyaWYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjx0ZXh0IGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSJib2xkIj5AcG9wMDgzNjwvdGV4dD48dGV4dCB5PSIyMiIgZm9udC1zaXplPSIxNCI+5LuF5L6b5a2m5Lmg5Lqk5rWBIMK3IOacque7j+aOiOadg+emgeatouWVhueUqDwvdGV4dD48L2c+PC9zdmc+) center center repeat;opacity:.105;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+dialog::after{position:absolute;border-radius:inherit}
+#paper::after{content:"@pop0836 · 未经授权禁止商用";position:absolute;right:12px;bottom:12px;color:#456372;font-size:12px;opacity:.72;pointer-events:none;user-select:none}
+@media(max-width:760px){body::after,dialog::after{background-size:275px auto}#paper::after{font-size:10px;right:7px;bottom:8px}}
+#paper:has(#scene:not(:has(.handle)))::after{display:none}
 </style></head>
 <body>
 <div id="veil"></div><aside>
