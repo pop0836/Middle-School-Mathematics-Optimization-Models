@@ -31,6 +31,50 @@
 | [10](https://pop0836.github.io/Middle-School-Mathematics-Optimization-Models/#56) | 一次函数 | 2 |
 | [11](https://pop0836.github.io/Middle-School-Mathematics-Optimization-Models/#58) | 二次函数 | 2 |
 
+## 互动演示截图
+
+点击截图进入对应例题。拖动橙色点，观察角度、长度和右侧曲线如何变化。
+
+### [例 1　河边饮马的最短路径](https://pop0836.github.io/Middle-School-Mathematics-Optimization-Models/#1)
+
+[![河边饮马的最短路径的动态图与实时测量](./screenshots/example-1.png)](https://pop0836.github.io/Middle-School-Mathematics-Optimization-Models/#1)
+
+### [例 23　把一半的距离变成垂线段](https://pop0836.github.io/Middle-School-Mathematics-Optimization-Models/#23)
+
+[![把一半的距离变成垂线段的动态图与实时测量](./screenshots/example-23.png)](https://pop0836.github.io/Middle-School-Mathematics-Optimization-Models/#23)
+
+### [例 31　正方形中的距离差最大值](https://pop0836.github.io/Middle-School-Mathematics-Optimization-Models/#31)
+
+[![正方形中的距离差最大值的动态图与实时测量](./screenshots/example-31.png)](https://pop0836.github.io/Middle-School-Mathematics-Optimization-Models/#31)
+
+### [例 34　三角形内的费马点](https://pop0836.github.io/Middle-School-Mathematics-Optimization-Models/#34)
+
+[![三角形内的费马点的动态图与实时测量](./screenshots/example-34.png)](https://pop0836.github.io/Middle-School-Mathematics-Optimization-Models/#34)
+
+### [例 42　矩形中两个自由移动的点](https://pop0836.github.io/Middle-School-Mathematics-Optimization-Models/#42)
+
+[![矩形中两个自由移动的点的动态图与实时测量](./screenshots/example-42.png)](https://pop0836.github.io/Middle-School-Mathematics-Optimization-Models/#42)
+
+### [例 48　中点沿哪条线运动？](https://pop0836.github.io/Middle-School-Mathematics-Optimization-Models/#48)
+
+[![中点沿哪条线运动？的动态图与实时测量](./screenshots/example-48.png)](https://pop0836.github.io/Middle-School-Mathematics-Optimization-Models/#48)
+
+### [例 50　圆周上的中点轨迹](https://pop0836.github.io/Middle-School-Mathematics-Optimization-Models/#50)
+
+[![圆周上的中点轨迹的动态图与实时测量](./screenshots/example-50.png)](https://pop0836.github.io/Middle-School-Mathematics-Optimization-Models/#50)
+
+### [例 52　看一块广告牌的最佳视角](https://pop0836.github.io/Middle-School-Mathematics-Optimization-Models/#52)
+
+[![看一块广告牌的最佳视角的动态图与实时测量](./screenshots/example-52.png)](https://pop0836.github.io/Middle-School-Mathematics-Optimization-Models/#52)
+
+### [例 57　两条生产线怎样分工最快？](https://pop0836.github.io/Middle-School-Mathematics-Optimization-Models/#57)
+
+[![两条生产线怎样分工最快？的动态图与实时测量](./screenshots/example-57.png)](https://pop0836.github.io/Middle-School-Mathematics-Optimization-Models/#57)
+
+### [例 58　小球飞行的最高点](https://pop0836.github.io/Middle-School-Mathematics-Optimization-Models/#58)
+
+[![小球飞行的最高点的动态图与实时测量](./screenshots/example-58.png)](https://pop0836.github.io/Middle-School-Mathematics-Optimization-Models/#58)
+
 ## 资料与离线使用
 
 专题 1 至 5 根据《初中数学最全最值问题汇总》整理，合并重复题并拆分多步骤问题，共 47 个示例。点击「原题对照」可翻阅 53 页原图。第 26、44 页的勘误见对应题目。专题 6 至 11 在原资料中仅有目录，另补充 12 个自编示例。
